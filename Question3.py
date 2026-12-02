@@ -4,3 +4,4 @@ extractedNumber = phoneNumber[0]
 remainingNumber = phoneNumber[1:-1]
 remainingNumber  = int(remainingNumber)
 print(type(remainingNumber))
+sum = 1+1
